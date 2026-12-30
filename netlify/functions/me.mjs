@@ -1,0 +1,2 @@
+import {sql,readToken,response} from './_shared.mjs';
+export const handler=async e=>{try{const p=readToken(e);const rows=await sql()`SELECT name,status FROM members WHERE id=${p.id}`;if(!rows.length)return response(404,{error:'Member tidak ditemukan'});return response(200,rows[0])}catch(err){return response(401,{error:err.message})}};
