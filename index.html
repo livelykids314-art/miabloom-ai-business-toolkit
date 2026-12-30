@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#241044"><title>MIABLOOM AI Business Toolkit</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/">🌸 MIABLOOM <small>AI BUSINESS TOOLKIT</small></a><div id="top-actions"><button class="ghost" id="logoutBtn" hidden>Keluar</button></div></header>
+<main>
+<section id="auth" class="auth-wrap">
+  <div class="hero"><span class="eyebrow">YOUR CREATIVE BUSINESS PARTNER</span><h1>Ide jadi karya.<br><em>Karya jadi peluang.</em></h1><p>Lima tools AI untuk membantu membuat konten dan materi promosi bisnis dengan lebih praktis.</p><div class="chips"><span>✦ 5 AI Tools</span><span>✦ Member approved</span><span>✦ Akses pribadi</span></div></div>
+  <div class="panel auth-panel"><div class="tabs"><button class="tab active" data-tab="login">Masuk</button><button class="tab" data-tab="register">Daftar member</button></div>
+  <form id="loginForm"><h2>Selamat datang kembali</h2><label>Email<input type="email" id="loginEmail" required autocomplete="email"></label><label>Kata sandi<input type="password" id="loginPassword" required autocomplete="current-password"></label><button class="primary full">Masuk ke Toolkit</button></form>
+  <form id="registerForm" hidden><h2>Buat akun member</h2><label>Nama<input id="regName" required autocomplete="name"></label><label>Email<input type="email" id="regEmail" required autocomplete="email"></label><label>Kata sandi<input type="password" id="regPassword" minlength="8" required autocomplete="new-password"></label><button class="primary full">Kirim pendaftaran</button><p class="muted">Akun akan aktif setelah disetujui admin.</p></form><p id="authMsg" class="message" aria-live="polite"></p></div>
+</section>
+<section id="pending" hidden class="center panel"><div class="bigicon">⏳</div><h1>Pendaftaran sedang ditinjau</h1><p>Akun Anda belum disetujui admin. Silakan kembali setelah menerima konfirmasi.</p><button class="ghost" id="pendingLogout">Keluar</button></section>
+<section id="app" hidden>
+  <div class="welcome"><div><span class="eyebrow">MEMBER WORKSPACE</span><h1>Halo, <span id="memberName">Member</span> 🌸</h1><p>Pilih tools dan mulai kembangkan ide bisnismu.</p></div><div class="member-pill">✦ MEMBER AKTIF</div></div>
+  <div class="tool-grid" id="toolGrid">
+    <button class="tool-card selected" data-tool="caption"><span>✍️</span><small>01 · PROMOTION</small><b>Caption Promosi Generator</b><p>Buat caption jualan yang menarik dan persuasif.</p></button>
+    <button class="tool-card" data-tool="description"><span>🛍️</span><small>02 · PRODUCT</small><b>Deskripsi Produk Generator</b><p>Ubah detail produk menjadi deskripsi yang meyakinkan.</p></button>
+    <button class="tool-card" data-tool="tiktok"><span>🎬</span><small>03 · CONTENT</small><b>Ide Konten TikTok Generator</b><p>Temukan ide, hook, dan konsep konten.</p></button>
+    <button class="tool-card" data-tool="script"><span>🎥</span><small>04 · VIDEO</small><b>Script Video Promosi Generator</b><p>Susun naskah video promosi siap produksi.</p></button>
+    <button class="tool-card" data-tool="design"><span>🎨</span><small>05 · CREATIVE</small><b>Desain Iklan Generator</b><p>Buat arahan visual dan prompt desain iklan.</p></button>
+  </div>
+  <section class="workspace panel"><div class="workspace-head"><div><span class="eyebrow">AI CREATIVE STUDIO</span><h2 id="toolTitle">Caption Promosi Generator</h2><p id="toolDesc">Buat caption promosi yang sesuai dengan target pelanggan.</p></div><span class="spark">✦ AI</span></div>
+  <form id="generateForm"><div class="fields"><label>Nama produk / bisnis<input id="product" placeholder="Contoh: Hampers kue premium" required></label><label>Target pelanggan<input id="audience" placeholder="Contoh: wanita usia 20–35 tahun"></label><label>Keunggulan / detail produk<textarea id="details" rows="3" placeholder="Tuliskan manfaat, harga, keunikan, atau informasi penting..."></textarea></label><label>Gaya bahasa<select id="tone"><option>Persuasif dan menarik</option><option>Ramah dan santai</option><option>Elegan dan premium</option><option>Ceria dan playful</option><option>Profesional</option></select></label><label id="extraLabel">Platform<select id="platform"><option>Instagram</option><option>TikTok</option><option>WhatsApp</option><option>Facebook</option><option>Marketplace</option></select></label></div><button class="primary" id="generateBtn">✦ Buat dengan AI</button></form>
+  <div id="resultWrap" hidden class="result"><div class="result-head"><h3>Hasil generasi</h3><button class="ghost small" id="copyBtn">Salin hasil</button></div><pre id="result"></pre></div><p id="toolMsg" class="message" aria-live="polite"></p></section>
+  <footer>MIABLOOM AI BUSINESS TOOLKIT <span>·</span> Konten kreatif dimulai dari sini 🌸</footer>
+</section>
+</main><script src="/app.js"></script></body></html>
